@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nexova Consulting — Strategy. Growth. Results.</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-left">
+    <div class="t-item">📍 14 Adeola Odeku Street, Victoria Island, Lagos</div>
+    <div class="t-item">📞 <a href="tel:+2341234567890">+234 (0)1 234 5678</a></div>
+    <div class="t-item">✉️ <a href="mailto:hello@nexovaconsulting.com">hello@nexovaconsulting.com</a></div>
+  </div>
+  <div style="display:flex;gap:10px">
+    <div class="t-social">f</div><div class="t-social">𝕏</div><div class="t-social">in</div><div class="t-social">◎</div>
+  </div>
+</div>
+
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="logo">
+      <div class="logo-mark">Nx</div>
+      <div class="logo-name">Nexova<span>.</span></div>
+    </a>
+    <ul class="nav-links">
+      <li class="nav-item"><a href="#" class="nav-link active">Services <span class="chev">▾</span></a>
+        <div class="dropdown">
+          <a href="#">Strategy &amp; Advisory</a><a href="#">Business Transformation</a>
+          <a href="#">Financial Consulting</a><a href="#">Technology &amp; Digital</a><a href="#">HR &amp; Talent</a>
+        </div>
+      </li>
+      <li class="nav-item"><a href="#" class="nav-link">Industries <span class="chev">▾</span></a>
+        <div class="dropdown">
+          <a href="#">Financial Services</a><a href="#">Oil &amp; Gas</a>
+          <a href="#">Telecoms &amp; Tech</a><a href="#">Manufacturing</a><a href="#">Healthcare</a>
+        </div>
+      </li>
+      <li class="nav-item"><a href="#" class="nav-link">About <span class="chev">▾</span></a>
+        <div class="dropdown">
+          <a href="#">Who We Are</a><a href="#">Our Team</a><a href="#">Our Values</a><a href="#">Careers</a>
+        </div>
+      </li>
+      <li class="nav-item"><a href="#" class="nav-link">Insights</a></li>
+      <li class="nav-item"><a href="#" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="btn-ghost">Client Portal</button>
+      <button class="btn-cta">Book a Consultation</button>
+      <button class="hamburger" id="hbg"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<div class="mob-nav" id="mobNav">
+  <div class="mob-inner">
+    <div class="mob-link" onclick="tsub('ms1',this)">Services <span>▾</span></div>
+    <div class="mob-sub" id="ms1">
+      <a href="#">Strategy &amp; Advisory</a><a href="#">Business Transformation</a>
+      <a href="#">Financial Consulting</a><a href="#">Technology &amp; Digital</a>
+    </div>
+    <div class="mob-link" onclick="tsub('ms2',this)">Industries <span>▾</span></div>
+    <div class="mob-sub" id="ms2">
+      <a href="#">Financial Services</a><a href="#">Oil &amp; Gas</a>
+      <a href="#">Telecoms &amp; Tech</a><a href="#">Manufacturing</a>
+    </div>
+    <a class="mob-link" href="#">About</a>
+    <a class="mob-link" href="#">Insights</a>
+    <a class="mob-link" href="#">Contact</a>
+    <div class="mob-actions">
+      <button class="btn-ghost">Client Portal</button>
+      <button class="btn-cta">Book a Consultation →</button>
+    </div>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hbg"><div class="hc1"></div><div class="hc2"></div><div class="hgrid"></div></div>
+  <div class="hero-inner">
+    <div>
+      <div class="hero-badge"><span class="bp"></span><span>Trusted by 200+ African Businesses</span></div>
+      <h1 class="hero-title">We Help Businesses<br><span class="ul">Grow Faster</span>,<br><span class="accent">Smarter.</span></h1>
+      <p class="hero-sub">Nexova Consulting delivers data-driven strategy, operational transformation, and financial advisory services to help organisations across Africa unlock their full potential.</p>
+      <div class="hcta">
+        <button class="btn-hm">Book a Free Consultation →</button>
+        <button class="btn-hg">Explore Our Services</button>
+      </div>
+      <div class="htrust">
+        <div class="trust-item"><span class="ti">✓</span> 15+ Years Experience</div>
+        <div class="tdiv"></div>
+        <div class="trust-item"><span class="ti">✓</span> 200+ Clients Served</div>
+        <div class="tdiv"></div>
+        <div class="trust-item"><span class="ti">✓</span> Pan-African Reach</div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="fchip fc1"><span class="ci">📈</span><div><div style="font-size:13px;font-weight:800;color:var(--blue-dark)">Revenue Growth</div><div class="cup">↑ 42% avg. for clients</div></div></div>
+      <div class="fchip fc2"><span class="ci">🏆</span><div><div style="font-size:13px;font-weight:800;color:var(--blue-dark)">Best Consultancy</div><div style="font-size:11px;color:var(--muted)">BusinessDay Awards 2024</div></div></div>
+      <div class="dash-card">
+        <div class="dc-head">
+          <div class="dc-title">Client Performance Dashboard</div>
+          <div class="dc-badge"><span class="ldot"></span> Live</div>
+        </div>
+        <div class="kpi-row">
+          <div class="kpi"><div class="kn" style="color:var(--blue)">₦4.2B</div><div class="kl">Revenue</div></div>
+          <div class="kpi"><div class="kn" style="color:var(--orange)">94%</div><div class="kl">Retention</div></div>
+          <div class="kpi"><div class="kn" style="color:var(--green)">12×</div><div class="kl">Avg ROI</div></div>
+        </div>
+        <div class="chart-wrap">
+          <div class="clabel">Quarterly Growth Index</div>
+          <div class="bar-chart">
+            <div class="bar" style="height:40%;animation-delay:.1s"></div>
+            <div class="bar" style="height:55%;animation-delay:.2s"></div>
+            <div class="bar" style="height:48%;animation-delay:.3s"></div>
+            <div class="bar" style="height:70%;animation-delay:.4s"></div>
+            <div class="bar" style="height:62%;animation-delay:.5s"></div>
+            <div class="bar" style="height:85%;animation-delay:.6s"></div>
+            <div class="bar active" style="height:96%;animation-delay:.7s"></div>
+          </div>
+        </div>
+        <div class="dc-clients">
+          <div style="display:flex;align-items:center;gap:10px">
+            <div class="cavs">
+              <div class="cav" style="background:var(--blue)">A</div>
+              <div class="cav" style="background:var(--orange)">G</div>
+              <div class="cav" style="background:var(--green)">S</div>
+              <div class="cav" style="background:var(--cyan)">T</div>
+            </div>
+            <div class="ctxt"><span>+196 clients</span> this year</div>
+          </div>
+          <div style="font-size:12px;font-weight:700;color:var(--green)">↑ 28% YoY</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-wave"><svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none"><path d="M0,80 L0,45 Q360,5 720,42 Q1080,78 1440,36 L1440,80 Z" fill="#001f5c"/></svg></div>
+</section>
+
+<!-- STATS -->
+<div class="stats-strip">
+  <div class="ss-inner">
+    <div class="si reveal"><div class="sib">💼</div><div><div class="sn">200<em>+</em></div><div class="sl">Clients Served</div></div></div>
+    <div class="si reveal r1"><div class="sib">🌍</div><div><div class="sn">12</div><div class="sl">African Countries</div></div></div>
+    <div class="si reveal r2"><div class="sib">📊</div><div><div class="sn">₦4<em>.2B</em></div><div class="sl">Revenue Generated</div></div></div>
+    <div class="si reveal r3"><div class="sib">🏆</div><div><div class="sn">15<em>+</em></div><div class="sl">Years of Excellence</div></div></div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="sec">
+  <div class="sh reveal">
+    <div class="kicker">What We Do</div>
+    <h2 class="st">Expert Services That <span>Drive Results</span></h2>
+    <p class="sd">From strategic planning to execution, Nexova delivers end-to-end consulting services tailored to your unique business challenges.</p>
+  </div>
+  <div class="svcs-grid">
+    <div class="svc reveal"><div class="svc-icon">🎯</div><div class="svc-title">Strategy &amp; Advisory</div><p class="svc-desc">We help you define clear vision, craft winning strategies, and build roadmaps that translate ambition into measurable outcomes for your organisation.</p><a class="svc-link" href="#">Learn More →</a></div>
+    <div class="svc reveal r1"><div class="svc-icon">🔄</div><div class="svc-title">Business Transformation</div><p class="svc-desc">Redesign your operating model, streamline processes, and embed a culture of continuous improvement to unlock sustainable competitive advantage.</p><a class="svc-link" href="#">Learn More →</a></div>
+    <div class="svc reveal r2"><div class="svc-icon">📊</div><div class="svc-title">Financial Advisory</div><p class="svc-desc">Capital raising, financial modelling, M&amp;A advisory, and restructuring services to optimise your financial performance and create lasting shareholder value.</p><a class="svc-link" href="#">Learn More →</a></div>
+    <div class="svc reveal r3"><div class="svc-icon">💻</div><div class="svc-title">Technology &amp; Digital</div><p class="svc-desc">Navigate digital transformation with confidence. From tech strategy and system architecture to data analytics and AI adoption — we guide you every step of the way.</p><a class="svc-link" href="#">Learn More →</a></div>
+    <div class="svc reveal"><div class="svc-icon">👥</div><div class="svc-title">HR &amp; Talent Management</div><p class="svc-desc">Build the workforce your organisation needs. We support talent strategy, leadership development, organisational design, and culture change programmes.</p><a class="svc-link" href="#">Learn More →</a></div>
+    <div class="svc reveal r1"><div class="svc-icon">🌱</div><div class="svc-title">Sustainability &amp; ESG</div><p class="svc-desc">Embed environmental, social, and governance excellence into your core strategy. Build a resilient, future-ready business that creates value for all stakeholders.</p><a class="svc-link" href="#">Learn More →</a></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<div class="sec-full">
+  <div class="sfi">
+    <div class="about-grid">
+      <div class="reveal" style="position:relative">
+        <div class="aib">
+          <div class="ail">
+            <div style="font-family:'Nunito',sans-serif;font-size:13px;font-weight:800;color:rgba(255,255,255,0.55);letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px">Client Success Metrics</div>
+            <div class="air"><div class="ailabel">Revenue</div><div class="aibw"><div class="aibr" style="width:87%;background:linear-gradient(90deg,var(--orange),#ffaa70);animation-delay:.2s"></div></div><div class="aipct">87%</div></div>
+            <div class="air"><div class="ailabel">Efficiency</div><div class="aibw"><div class="aibr" style="width:92%;background:linear-gradient(90deg,var(--cyan),var(--cyan-light));animation-delay:.4s"></div></div><div class="aipct">92%</div></div>
+            <div class="air"><div class="ailabel">Retention</div><div class="aibw"><div class="aibr" style="width:94%;background:linear-gradient(90deg,var(--green),#86efac);animation-delay:.6s"></div></div><div class="aipct">94%</div></div>
+            <div class="air"><div class="ailabel">Growth</div><div class="aibw"><div class="aibr" style="width:78%;background:linear-gradient(90deg,#a78bfa,#c4b5fd);animation-delay:.8s"></div></div><div class="aipct">78%</div></div>
+          </div>
+          <div class="am">
+            <div class="amb"><div class="amn">200+</div><div class="aml">Projects</div></div>
+            <div class="amb"><div class="amn">98%</div><div class="aml">Satisfaction</div></div>
+            <div class="amb"><div class="amn">12×</div><div class="aml">Avg. ROI</div></div>
+            <div class="amb"><div class="amn">15yr</div><div class="aml">Experience</div></div>
+          </div>
+        </div>
+        <div class="awb"><div class="awi">🏆</div><div class="awt">Best Consultancy<br>Nigeria 2024</div></div>
+      </div>
+      <div>
+        <div class="kicker reveal">Why Choose Nexova</div>
+        <h2 class="st reveal" style="text-align:left;margin-top:12px">Your Success Is<br>Our <span>Only Metric</span></h2>
+        <p class="sd reveal" style="text-align:left;margin:0 0 8px">We don't just deliver reports — we work alongside your team to implement change that sticks. Our results speak louder than promises.</p>
+        <div class="apts">
+          <div class="apt reveal"><div class="api" style="background:var(--blue-light)">🔭</div><div><div class="apt-title">Deep Industry Expertise</div><p class="apt-desc">Our senior consultants average 18+ years on-the-ground experience across Nigeria's most complex industries, from oil &amp; gas to fintech.</p></div></div>
+          <div class="apt reveal r1"><div class="api" style="background:var(--orange-lt)">📐</div><div><div class="apt-title">Bespoke, Not Off-the-Shelf</div><p class="apt-desc">We reject generic frameworks. Every engagement is built ground-up around your specific context, goals, and market dynamics.</p></div></div>
+          <div class="apt reveal r2"><div class="api" style="background:rgba(34,197,94,0.1)">📍</div><div><div class="apt-title">Pan-African Presence</div><p class="apt-desc">With offices in Lagos, Abuja, Accra, and Nairobi, we understand the nuances of doing business across African markets like no one else.</p></div></div>
+          <div class="apt reveal r3"><div class="api" style="background:rgba(0,180,216,0.1)">🤝</div><div><div class="apt-title">Long-Term Partnership</div><p class="apt-desc">94% of our clients return for additional engagements. We build relationships that extend far beyond individual projects.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PROCESS -->
+<section class="sec">
+  <div class="sh reveal">
+    <div class="kicker">Our Approach</div>
+    <h2 class="st">How We Work <span>With You</span></h2>
+    <p class="sd">A structured yet flexible engagement model designed to deliver impact at every stage of your journey.</p>
+  </div>
+  <div class="pg">
+    <div class="ps reveal"><div class="pnb">01</div><div class="psi">🔍</div><div class="ps-title">Discover &amp; Diagnose</div><p class="ps-desc">We start with a deep-dive into your business — understanding your challenges, goals, market position, and internal capabilities.</p></div>
+    <div class="ps reveal r1"><div class="pnb">02</div><div class="psi">🗺</div><div class="ps-title">Design the Strategy</div><p class="ps-desc">Our team crafts a tailored roadmap — clear priorities, proven frameworks, and actionable initiatives aligned to your specific context.</p></div>
+    <div class="ps reveal r2"><div class="pnb">03</div><div class="psi">⚙️</div><div class="ps-title">Execute &amp; Implement</div><p class="ps-desc">We work shoulder-to-shoulder with your team to bring the strategy to life — managing change, removing blockers, and driving progress.</p></div>
+    <div class="ps reveal r3"><div class="pnb">04</div><div class="psi">📈</div><div class="ps-title">Measure &amp; Optimise</div><p class="ps-desc">Results are tracked rigorously. We refine continuously to ensure the strategy delivers the full value we committed to — and beyond.</p></div>
+  </div>
+</section>
+
+<!-- INDUSTRIES -->
+<div class="sec-full">
+  <div class="sfi">
+    <div class="sh reveal">
+      <div class="kicker">Industries</div>
+      <h2 class="st">Sectors We <span>Serve</span></h2>
+      <p class="sd">Deep sector expertise across Nigeria and Africa's most dynamic industries.</p>
+    </div>
+    <div class="ig">
+      <div class="ic reveal"><div class="ic-icon">🏦</div><div class="ic-name">Financial Services</div></div>
+      <div class="ic reveal r1"><div class="ic-icon">⛽</div><div class="ic-name">Oil &amp; Gas</div></div>
+      <div class="ic reveal r2"><div class="ic-icon">📡</div><div class="ic-name">Telecoms &amp; Tech</div></div>
+      <div class="ic reveal r3"><div class="ic-icon">🏭</div><div class="ic-name">Manufacturing</div></div>
+      <div class="ic reveal"><div class="ic-icon">🏥</div><div class="ic-name">Healthcare</div></div>
+      <div class="ic reveal r1"><div class="ic-icon">🏗</div><div class="ic-name">Real Estate</div></div>
+      <div class="ic reveal r2"><div class="ic-icon">🌾</div><div class="ic-name">Agriculture</div></div>
+      <div class="ic reveal r3"><div class="ic-icon">🏛</div><div class="ic-name">Public Sector</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- TEAM -->
+<section class="sec">
+  <div class="sh reveal">
+    <div class="kicker">Our Team</div>
+    <h2 class="st">Meet the <span>Experts</span></h2>
+    <p class="sd">Seasoned professionals with global exposure and deep African market knowledge.</p>
+  </div>
+  <div class="tg">
+    <div class="tc reveal"><div class="tav" style="background:linear-gradient(135deg,var(--blue),var(--blue-mid))">AO</div><div class="tn">Adaeze Okonkwo</div><div class="tr">Managing Partner &amp; CEO</div><p class="tb">22 years in strategy consulting. Former McKinsey Principal. MBA, INSEAD. Specialist in financial services transformation across Africa.</p></div>
+    <div class="tc reveal r1"><div class="tav" style="background:linear-gradient(135deg,var(--orange),#ffaa70)">BM</div><div class="tn">Babatunde Mensah</div><div class="tr">Partner, Digital &amp; Technology</div><p class="tb">Ex-Deloitte Digital. 18 years guiding tech-enabled transformation for Fortune 500 firms and Nigeria's top conglomerates.</p></div>
+    <div class="tc reveal r2"><div class="tav" style="background:linear-gradient(135deg,var(--cyan),#0077b6)">CE</div><div class="tn">Chioma Eze</div><div class="tr">Director, Financial Advisory</div><p class="tb">CFA charterholder. 15+ years in M&amp;A, capital markets, and restructuring. Closed over $800M in deals across West Africa.</p></div>
+    <div class="tc reveal r3"><div class="tav" style="background:linear-gradient(135deg,var(--green),#0d9488)">EN</div><div class="tn">Emeka Nwosu</div><div class="tr">Director, People &amp; Organisation</div><p class="tb">HR transformation specialist. Designed talent strategies for 40+ organisations across Nigeria, Ghana, and Kenya.</p></div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<div class="sec-full">
+  <div class="sfi">
+    <div class="sh reveal">
+      <div class="kicker">Client Stories</div>
+      <h2 class="st">What Our <span>Clients Say</span></h2>
+      <p class="sd">Real impact. Real businesses. Real results across Africa's most dynamic organisations.</p>
+    </div>
+    <div class="tstg">
+      <div class="tstc reveal"><div class="tst-stars">★★★★★</div><span class="qm">"</span><p class="tst-text">Nexova helped us double our operational efficiency in under 12 months. Their team embedded with ours and delivered recommendations that were actually implementable — not just theoretical. Exceptional.</p><div class="tst-auth"><div class="tsta" style="background:var(--blue)">FK</div><div><div class="tstn">Femi Kamara</div><div class="tstr">CEO, Pinnacle Bank Nigeria</div></div></div></div>
+      <div class="tstc reveal r1"><div class="tst-stars">★★★★★</div><span class="qm">"</span><p class="tst-text">The digital transformation roadmap Nexova built for us became the foundation of our five-year growth plan. They understood our market context deeply. We couldn't have done it without them.</p><div class="tst-auth"><div class="tsta" style="background:var(--orange)">SL</div><div><div class="tstn">Sarah Lawal</div><div class="tstr">COO, TechBridge Africa</div></div></div></div>
+      <div class="tstc reveal r2"><div class="tst-stars">★★★★★</div><span class="qm">"</span><p class="tst-text">Our M&amp;A advisory work with Nexova was seamless. They handled complexity with confidence, communicated clearly, and helped us close a deal that created enormous value for our shareholders.</p><div class="tst-auth"><div class="tsta" style="background:var(--green)">IA</div><div><div class="tstn">Ibrahim Abdullahi</div><div class="tstr">Group CFO, Meridian Holdings</div></div></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<section class="sec">
+  <div class="sh reveal">
+    <div class="kicker">Get In Touch</div>
+    <h2 class="st">Let's Start a <span>Conversation</span></h2>
+    <p class="sd">Tell us about your business challenge — we'll show you what's possible.</p>
+  </div>
+  <div class="cg">
+    <div class="reveal">
+      <h3 style="font-family:'Nunito',sans-serif;font-size:22px;font-weight:900;color:var(--blue-dark);margin-bottom:8px">We'd love to hear from you</h3>
+      <p style="font-size:14px;color:var(--muted);line-height:1.75;max-width:42ch">Whether you have a specific challenge or just want to explore what Nexova can do for your organisation, our team is ready to help.</p>
+      <div class="cii">
+        <div class="ci-item"><div class="ci-icon">📍</div><div><div class="ci-label">Head Office</div><div class="ci-val">14 Adeola Odeku Street, Victoria Island, Lagos</div></div></div>
+        <div class="ci-item"><div class="ci-icon">📞</div><div><div class="ci-label">Phone</div><div class="ci-val">+234 (0)1 234 5678</div></div></div>
+        <div class="ci-item"><div class="ci-icon">✉️</div><div><div class="ci-label">Email</div><div class="ci-val">hello@nexovaconsulting.com</div></div></div>
+        <div class="ci-item"><div class="ci-icon">🕐</div><div><div class="ci-label">Office Hours</div><div class="ci-val">Monday – Friday, 8:00am – 6:00pm WAT</div></div></div>
+      </div>
+    </div>
+    <div class="reveal r1">
+      <div class="cfc">
+        <div class="cf-title">Book a Free Consultation</div>
+        <p class="cf-sub">Fill in the form and a senior consultant will reach out within 24 hours.</p>
+        <div class="frow">
+          <div class="fg"><label class="fl">First Name</label><input class="fi" type="text" placeholder="Adaeze"></div>
+          <div class="fg"><label class="fl">Last Name</label><input class="fi" type="text" placeholder="Okonkwo"></div>
+        </div>
+        <div class="fg"><label class="fl">Email Address</label><input class="fi" type="email" placeholder="adaeze@company.com"></div>
+        <div class="fg"><label class="fl">Company Name</label><input class="fi" type="text" placeholder="Your Organisation"></div>
+        <div class="frow">
+          <div class="fg"><label class="fl">Service Needed</label>
+            <select class="fsel"><option value="">Select a service</option><option>Strategy &amp; Advisory</option><option>Business Transformation</option><option>Financial Advisory</option><option>Technology &amp; Digital</option><option>HR &amp; Talent</option><option>ESG &amp; Sustainability</option></select>
+          </div>
+          <div class="fg"><label class="fl">Budget Range</label>
+            <select class="fsel"><option value="">Select range</option><option>Under ₦5M</option><option>₦5M – ₦20M</option><option>₦20M – ₦50M</option><option>₦50M+</option></select>
+          </div>
+        </div>
+        <div class="fg"><label class="fl">Tell Us About Your Challenge</label><textarea class="fta" placeholder="Briefly describe what you're looking to achieve…"></textarea></div>
+        <button class="btn-sub">Send Message →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA STRIP -->
+<div class="cta-strip">
+  <div class="csi">
+    <div><h2 class="cst">Ready to Transform Your Business?</h2><p class="css">Join 200+ organisations that trust Nexova to unlock their growth potential.</p></div>
+    <div class="csb"><button class="bw">Book a Consultation</button><button class="bow">View Our Work</button></div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="fi-inner">
+    <div class="ft">
+      <div>
+        <div class="logo"><div class="logo-mark">Nx</div><div class="logo-name" style="color:#fff">Nexova<span>.</span></div></div>
+        <p class="fbd">Africa's leading management consultancy. Strategy, transformation, and financial advisory services for businesses serious about growth.</p>
+        <div class="fsoc"><div class="fsb">f</div><div class="fsb">𝕏</div><div class="fsb">in</div><div class="fsb">◎</div></div>
+      </div>
+      <div>
+        <div class="fct">Services</div>
+        <ul class="flinks"><li><a href="#">Strategy &amp; Advisory</a></li><li><a href="#">Business Transformation</a></li><li><a href="#">Financial Advisory</a></li><li><a href="#">Technology &amp; Digital</a></li><li><a href="#">HR &amp; Talent</a></li><li><a href="#">ESG &amp; Sustainability</a></li></ul>
+      </div>
+      <div>
+        <div class="fct">Company</div>
+        <ul class="flinks"><li><a href="#">About Nexova</a></li><li><a href="#">Our Team</a></li><li><a href="#">Our Values</a></li><li><a href="#">Careers</a></li><li><a href="#">Insights</a></li><li><a href="#">Contact</a></li></ul>
+      </div>
+      <div>
+        <div class="fct">Industries</div>
+        <ul class="flinks"><li><a href="#">Financial Services</a></li><li><a href="#">Oil &amp; Gas</a></li><li><a href="#">Telecoms &amp; Tech</a></li><li><a href="#">Manufacturing</a></li><li><a href="#">Healthcare</a></li><li><a href="#">Public Sector</a></li></ul>
+      </div>
+    </div>
+    <div class="fb">
+      <div class="fc">© 2025 Nexova Consulting Limited. All Rights Reserved.</div>
+      <div class="fleg"><a href="#">Privacy Policy</a><a href="#">Terms of Use</a><a href="#">Cookie Policy</a></div>
+    </div>
+  </div>
+</footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
